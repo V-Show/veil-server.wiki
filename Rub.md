@@ -16,4 +16,9 @@ Rub的功能是分配房间。
 	</iq>
 
 room是字符串类型，代表着房间名；
-create代表是新建一个房间，还是加入一个房间，如果为true，则是新建
+
+create代表是新建一个房间，还是加入一个房间，如果为true，则是新建。
+
+注意：
+
+rub需要user的vcard中有"GENDER"属性，GENDER属性的值为"male"或者"female"。
